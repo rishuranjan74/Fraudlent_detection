@@ -36,7 +36,7 @@ The classification report and ROC AUC score demonstrate the high performance of 
     accuracy                           1.00     99808
    macro avg       1.00      1.00      1.00     99808
 weighted avg       1.00      1.00      1.00     99808
-```
+
 
 This report indicates near-perfect precision and recall on both classes, which is expected with a well-engineered synthetic dataset.
 
